@@ -1,7 +1,6 @@
 package com.example.readwritesms
 
 import android.app.Activity
-import android.content.Context
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -21,6 +20,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import com.example.readwritesms.screen.RequestPermissions
+import com.example.readwritesms.screen.SMSApp
 import com.example.readwritesms.ui.theme.ReadWriteSMSTheme
 
 class MainActivity : ComponentActivity() {
